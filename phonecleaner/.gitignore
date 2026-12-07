@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & local data
+logs/
+*.log
+
+# Android platform-tools (downloaded separately)
+platform-tools/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

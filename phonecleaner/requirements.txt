@@ -1,0 +1,5 @@
+PySide6>=6.6.0
+adbutils>=2.0.0
+pytest>=8.0.0
+# Optional iOS support (DCIM only without jailbreak):
+# pymobiledevice3>=4.0.0

@@ -1,0 +1,53 @@
+{
+  "large_file_threshold_mb": 100,
+  "categories": {
+    "Images": ["jpg", "jpeg", "png", "gif", "webp", "heic", "heif", "bmp", "svg", "raw", "dng"],
+    "Videos": ["mp4", "mkv", "avi", "mov", "3gp", "webm", "flv", "wmv", "m4v"],
+    "Audio": ["mp3", "wav", "aac", "flac", "m4a", "ogg", "wma", "opus", "amr"],
+    "Documents": ["pdf", "doc", "docx", "xls", "xlsx", "ppt", "pptx", "txt", "csv", "rtf", "odt", "md"],
+    "Archives": ["zip", "rar", "7z", "tar", "gz", "bz2", "xz", "iso"],
+    "APKs / Installers": ["apk", "xapk", "apks", "aab"],
+    "Cache / Temp / Junk": ["tmp", "temp", "log", "cache", "bak", "old", "dmp", "thumbs"]
+  },
+  "app_media_folders": [
+    "whatsapp",
+    "telegram",
+    "viber",
+    "signal",
+    "instagram",
+    "snapchat",
+    "tiktok",
+    "facebook",
+    "messenger"
+  ],
+  "junk_folder_names": [
+    ".thumbnails",
+    "thumbnails",
+    "cache",
+    ".cache",
+    "temp",
+    ".temp",
+    "lost.dir"
+  ],
+  "protected_paths": [
+    "/system",
+    "/vendor",
+    "/product",
+    "/apex",
+    "/boot",
+    "/recovery",
+    "/data/system",
+    "/data/data",
+    "/sbin",
+    "/proc",
+    "/sys",
+    "/dev",
+    "/etc"
+  ],
+  "restricted_scan_paths": [
+    "/sdcard/Android/data",
+    "/sdcard/Android/obb",
+    "/storage/emulated/0/Android/data",
+    "/storage/emulated/0/Android/obb"
+  ]
+}

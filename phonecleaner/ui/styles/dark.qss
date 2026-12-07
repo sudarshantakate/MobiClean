@@ -1,0 +1,143 @@
+/* Dark Theme for PhoneCleaner */
+QMainWindow, QDialog {
+    background-color: #13151a;
+    color: #e6e8ee;
+    font-family: "Segoe UI", "Inter", sans-serif;
+    font-size: 13px;
+}
+
+QWidget {
+    color: #e6e8ee;
+}
+
+QFrame#Sidebar, QFrame#PreviewPanel, QFrame#TopBar, QFrame#BottomBar {
+    background-color: #1b1e26;
+    border: 1px solid #2a2f3b;
+    border-radius: 10px;
+}
+
+QLabel#SectionTitle {
+    font-size: 12px;
+    font-weight: 700;
+    color: #8b93a7;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+QLabel#DeviceTitle {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+QPushButton {
+    background-color: #262b36;
+    color: #e6e8ee;
+    border: 1px solid #343b4a;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #303746;
+    border-color: #4b556b;
+}
+
+QPushButton:disabled {
+    background-color: #1c2029;
+    color: #5d6475;
+    border-color: #252a35;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #2563eb;
+}
+
+QPushButton#DangerButton {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+}
+
+QPushButton#DangerButton:hover {
+    background-color: #dc2626;
+}
+
+QPushButton#DangerButton:disabled {
+    background-color: #3b2326;
+    color: #7c5256;
+}
+
+QLineEdit, QComboBox, QSpinBox {
+    background-color: #13151a;
+    color: #e6e8ee;
+    border: 1px solid #2e3442;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border-color: #3b82f6;
+}
+
+QListWidget {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+QListWidget::item {
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 2px;
+}
+
+QListWidget::item:selected {
+    background-color: #2a3a57;
+    color: #ffffff;
+}
+
+QListWidget::item:hover:!selected {
+    background-color: #232833;
+}
+
+QTableView {
+    background-color: #171a21;
+    alternate-background-color: #1b1f28;
+    gridline-color: #252a35;
+    border: 1px solid #2a2f3b;
+    border-radius: 10px;
+    selection-background-color: #2a3a57;
+    selection-color: #ffffff;
+}
+
+QHeaderView::section {
+    background-color: #1b1e26;
+    color: #9aa3b8;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #2a2f3b;
+    font-weight: 600;
+}
+
+QProgressBar {
+    background-color: #13151a;
+    border: 1px solid #2a2f3b;
+    border-radius: 6px;
+    text-align: center;
+    height: 14px;
+    color: #ffffff;
+    font-size: 11px;
+}
+
+QProgressBar::chunk {
+    background-color: #3b82f6;
+    border-radius: 5px;
+}
